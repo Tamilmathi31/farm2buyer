@@ -1,0 +1,247 @@
+// Prisma Schema for UzhavanLink - Tamil Nadu Farmer-First Marketplace
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  password     String
+  name         String
+  phone        String   @unique
+  role         String   @default("BUYER") // FARMER, BUYER, ADMIN
+  isVerified   Boolean  @default(false)
+  district     String   @default("Erode")
+  village      String   @default("Perundurai")
+  avatar       String?
+  bio          String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  farmerProfile   FarmerProfile?
+  animals         Animal[]
+  listings        Listing[]
+  sentMessages    Message[]      @relation("SentMessages")
+  receivedMessages Message[]     @relation("ReceivedMessages")
+  givenReviews    Review[]       @relation("GivenReviews")
+  receivedReviews Review[]       @relation("ReceivedReviews")
+  wishlist        Wishlist[]
+  notifications   Notification[]
+  reports         Report[]
+  reservedListings     Listing[]        @relation("ReservedListings")
+  buyerBookingRequests BookingRequest[] @relation("BuyerBookingRequests")
+}
+
+model FarmerProfile {
+  id                   String   @id @default(uuid())
+  userId               String   @unique
+  user                 User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  farmName             String
+  experienceYears      Int      @default(5)
+  totalLandAcres       Float    @default(2.5)
+  verificationDocument String?
+  isGovtVerified       Boolean  @default(true)
+  verifiedBadge        Boolean  @default(true)
+  bio                  String?
+  rating               Float    @default(4.8)
+  totalReviews         Int      @default(12)
+  createdAt            DateTime @default(now())
+}
+
+model Category {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  nameTa      String
+  slug        String   @unique
+  icon        String   @default("🐄")
+  isLivestock Boolean  @default(true)
+  listings    Listing[]
+  animals     Animal[]
+}
+
+model Animal {
+  id                String   @id @default(uuid())
+  animalId          String   @unique // UL-XXXXX format
+  farmerId          String
+  farmer            User     @relation(fields: [farmerId], references: [id], onDelete: Cascade)
+  categoryId        String
+  category          Category @relation(fields: [categoryId], references: [id])
+  name              String
+  breed             String
+  ageYears          Int
+  ageMonths         Int      @default(0)
+  gender            String   @default("Female")
+  weightKg          Float
+  milkDailyLiters   Float    @default(0)
+  vaccinationStatus String   @default("Up to Date")
+  healthStatus      String   @default("Healthy")
+  isVerified        Boolean  @default(true)
+  photoUrl          String
+  description       String
+  locationDistrict  String   @default("Erode")
+  locationTaluk     String   @default("Perundurai")
+  trustScore        Int      @default(92)
+  trustScoreReason  String?
+  recommendedPrice  Float
+  priceRangeMin     Float
+  priceRangeMax     Float
+  status            String   @default("AVAILABLE")
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  healthRecords     HealthRecord[]
+  vaccinations      VaccinationRecord[]
+  listings          Listing[]
+}
+
+model HealthRecord {
+  id            String   @id @default(uuid())
+  animalId      String
+  animal        Animal   @relation(fields: [animalId], references: [id], onDelete: Cascade)
+  recordDate    DateTime @default(now())
+  condition     String
+  veterinarian  String
+  treatment     String
+  notes         String?
+}
+
+model VaccinationRecord {
+  id              String   @id @default(uuid())
+  animalId        String
+  animal          Animal   @relation(fields: [animalId], references: [id], onDelete: Cascade)
+  vaccineName     String
+  dateAdministered DateTime
+  nextDueDate     DateTime?
+  administeredBy  String
+}
+
+model Listing {
+  id               String   @id @default(uuid())
+  title            String
+  titleTa          String?
+  description      String
+  price            Float
+  categoryId       String
+  category         Category @relation(fields: [categoryId], references: [id])
+  farmerId         String
+  farmer           User     @relation(fields: [farmerId], references: [id], onDelete: Cascade)
+  animalId         String?
+  animal           Animal?  @relation(fields: [animalId], references: [id], onDelete: SetNull)
+  locationDistrict String   @default("Erode")
+  locationTaluk    String   @default("Perundurai")
+  imagesJson       String   // Stored as JSON array string
+  attributesJson   String?  // Category-specific attributes stored as JSON string
+  status           String   @default("AVAILABLE") // AVAILABLE, BOOKING_REQUESTED, RESERVED, SOLD
+  reservedById     String?
+  reservedBy       User?    @relation("ReservedListings", fields: [reservedById], references: [id], onDelete: SetNull)
+  isFeatured          Boolean   @default(false)
+  priceRating         String    @default("FAIR") // FAIR, HIGH, LOW
+  predictedPrice      Float?
+  estimatedMin        Float?
+  estimatedMax        Float?
+  modelVersion        String?
+  predictionTimestamp DateTime?
+  views               Int       @default(0)
+  createdAt           DateTime  @default(now())
+  updatedAt           DateTime  @updatedAt
+
+  messages         Message[]
+  wishlists        Wishlist[]
+  reports          Report[]
+  reviews          Review[]
+  bookingRequests  BookingRequest[]
+}
+
+model BookingRequest {
+  id        String   @id @default(uuid())
+  listingId String
+  listing   Listing  @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  buyerId   String
+  buyer     User     @relation("BuyerBookingRequests", fields: [buyerId], references: [id], onDelete: Cascade)
+  status    String   @default("PENDING") // PENDING, ACCEPTED, REJECTED, CANCELLED
+  note      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Message {
+  id         String   @id @default(uuid())
+  senderId   String
+  sender     User     @relation("SentMessages", fields: [senderId], references: [id], onDelete: Cascade)
+  receiverId String
+  receiver   User     @relation("ReceivedMessages", fields: [receiverId], references: [id], onDelete: Cascade)
+  listingId  String?
+  listing    Listing? @relation(fields: [listingId], references: [id], onDelete: SetNull)
+  text       String
+  read       Boolean  @default(false)
+  createdAt  DateTime @default(now())
+}
+
+model Review {
+  id         String   @id @default(uuid())
+  reviewerId String
+  reviewer   User     @relation("GivenReviews", fields: [reviewerId], references: [id], onDelete: Cascade)
+  farmerId   String
+  farmer     User     @relation("ReceivedReviews", fields: [farmerId], references: [id], onDelete: Cascade)
+  listingId  String?
+  listing    Listing? @relation(fields: [listingId], references: [id], onDelete: SetNull)
+  rating     Int      @default(5)
+  comment    String
+  createdAt  DateTime @default(now())
+}
+
+model Wishlist {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  listingId String
+  listing   Listing  @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, listingId])
+}
+
+model Notification {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title     String
+  message   String
+  link      String?
+  read      Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model Report {
+  id         String   @id @default(uuid())
+  reporterId String
+  reporter   User     @relation(fields: [reporterId], references: [id], onDelete: Cascade)
+  listingId  String
+  listing    Listing  @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  reason     String
+  status     String   @default("PENDING")
+  createdAt  DateTime @default(now())
+}
+
+model PriceHistory {
+  id                String   @id @default(uuid())
+  animalType        String   // Cow, Buffalo, Bull, Goat, Sheep, Horse, Pig, Hen/Chicken, Duck
+  breed             String
+  age               Int      @default(3)
+  weight            Float    @default(300)
+  milkYield         Float    @default(0)
+  healthStatus      String   @default("Healthy")
+  vaccinationStatus String   @default("Up to Date")
+  district          String   @default("Erode")
+  finalPrice        Float
+  saleDate          DateTime @default(now())
+  isVerifiedSale    Boolean  @default(false) // false = SAMPLE/REFERENCE, true = VERIFIED REAL SALE
+  sourceLabel       String   @default("REFERENCE") // REFERENCE or FARM2BUYER_VERIFIED
+  createdAt         DateTime @default(now())
+}

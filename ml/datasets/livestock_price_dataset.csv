@@ -1,0 +1,123 @@
+animal_type,breed,gender,age,weight_kg,milk_yield_l_day,health_status,vaccination_status,district,final_price,sale_date,data_source
+Cow,Jersey,Female,2,509.5,2.3,Good,Not Vaccinated,Thanjavur,57900,2026-07-02,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Jersey,Female,3,326.5,15.8,Needs Checkup,Vaccinated,Tirunelveli,66200,2025-10-09,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Jersey,Male,4,494.3,21.1,Good,Vaccinated,Tiruppur,79700,2022-06-28,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Sahiwal,Female,6,532.5,12.1,Fair,Vaccinated,Dindigul,81400,2024-10-07,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Jersey,Female,2,481.4,8.4,Good,Vaccinated,Madurai,69700,2023-06-12,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Holstein Friesian,Female,6,495.6,5.4,Needs Checkup,Not Vaccinated,Erode,43700,2026-04-22,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Sahiwal,Male,2,330.2,1.5,Fair,Partially Vaccinated,Coimbatore,56300,2024-04-21,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Gir,Female,8,559.6,5.4,Fair,Vaccinated,Dindigul,56900,2026-07-19,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Gir,Male,7,326.8,18.9,Good,Vaccinated,Salem,64600,2025-10-03,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Gir,Male,8,458.6,15.0,Needs Checkup,Vaccinated,Dindigul,58200,2024-11-11,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Jersey,Female,6,402.2,5.8,Needs Checkup,Not Vaccinated,Dindigul,40400,2022-11-10,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Kangayam,Female,5,303.5,10.7,Needs Checkup,Partially Vaccinated,Salem,40100,2024-04-02,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Holstein Friesian,Female,3,280.0,2.8,Needs Checkup,Vaccinated,Dindigul,39200,2024-09-28,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Kangayam,Female,8,587.5,8.8,Needs Checkup,Partially Vaccinated,Tirunelveli,57900,2026-08-04,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Holstein Friesian,Female,5,272.4,0.2,Needs Checkup,Vaccinated,Coimbatore,37000,2022-01-28,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Sahiwal,Male,3,430.0,2.9,Good,Not Vaccinated,Madurai,61500,2025-04-26,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Gir,Male,8,316.6,9.0,Fair,Partially Vaccinated,Erode,59600,2022-01-13,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Cow,Sahiwal,Male,3,337.0,4.0,Good,Partially Vaccinated,Thanjavur,52600,2022-08-26,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Murrah,Female,3,610.9,2.7,Good,Vaccinated,Tirunelveli,65400,2025-01-06,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Local,Male,3,744.1,11.1,Fair,Partially Vaccinated,Madurai,99700,2025-03-07,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Jaffarabadi,Female,6,737.5,0.9,Needs Checkup,Partially Vaccinated,Villupuram,57800,2026-03-02,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Murrah,Female,5,377.4,15.1,Fair,Vaccinated,Erode,91600,2022-10-03,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Local,Male,12,576.1,11.5,Good,Not Vaccinated,Tiruppur,68600,2024-08-11,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Murrah,Female,3,533.3,3.4,Good,Not Vaccinated,Villupuram,59400,2022-04-12,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Jaffarabadi,Male,5,525.3,8.5,Needs Checkup,Not Vaccinated,Tirunelveli,66000,2022-03-09,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Murrah,Male,4,647.0,3.4,Fair,Not Vaccinated,Salem,59700,2024-09-16,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Jaffarabadi,Male,3,386.9,5.3,Good,Vaccinated,Namakkal,60700,2023-12-15,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Local,Female,11,353.9,13.4,Needs Checkup,Vaccinated,Erode,68300,2023-01-10,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Jaffarabadi,Female,3,709.6,5.7,Needs Checkup,Vaccinated,Thanjavur,74200,2026-12-05,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Surti,Male,5,740.5,11.8,Good,Vaccinated,Salem,97700,2023-05-06,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Murrah,Female,9,698.9,5.6,Good,Partially Vaccinated,Dindigul,92900,2023-01-22,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Surti,Male,9,481.3,8.2,Fair,Not Vaccinated,Erode,78300,2024-01-04,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Jaffarabadi,Female,5,582.2,7.0,Good,Not Vaccinated,Madurai,76500,2026-09-04,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Local,Male,12,426.0,14.8,Good,Not Vaccinated,Coimbatore,88500,2023-06-14,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Murrah,Male,8,599.3,10.7,Needs Checkup,Partially Vaccinated,Erode,68800,2026-03-07,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Buffalo,Local,Male,9,620.9,13.3,Fair,Not Vaccinated,Salem,70100,2026-10-21,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Bull,Bargur,Male,9,426.7,,Needs Checkup,Vaccinated,Thanjavur,60800,2026-06-03,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Bull,Umblachery,Female,6,339.9,,Good,Vaccinated,Thanjavur,50000,2022-08-14,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Bull,Local,Male,5,537.3,,Fair,Vaccinated,Namakkal,51500,2022-07-08,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Bull,Umblachery,Female,10,435.8,,Good,Partially Vaccinated,Tirunelveli,43800,2026-09-20,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Bull,Bargur,Male,9,495.1,,Needs Checkup,Partially Vaccinated,Tirunelveli,77500,2025-08-09,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Bull,Umblachery,Male,6,556.3,,Needs Checkup,Vaccinated,Tirunelveli,44900,2024-04-09,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Bull,Bargur,Female,7,607.2,,Good,Vaccinated,Erode,64300,2023-02-14,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Bull,Hallikar,Female,7,467.0,,Good,Partially Vaccinated,Namakkal,65500,2022-10-13,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Bull,Hallikar,Male,2,627.1,,Fair,Not Vaccinated,Madurai,77200,2026-04-16,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Bull,Umblachery,Male,6,424.3,,Fair,Not Vaccinated,Coimbatore,68000,2023-08-05,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Local,Female,1,74.0,,Good,Not Vaccinated,Villupuram,14500,2023-01-09,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Kodi Adu,Male,6,28.8,,Fair,Partially Vaccinated,Tiruppur,13200,2024-02-16,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Salem Black,Female,1,80.0,,Needs Checkup,Vaccinated,Tiruppur,16300,2022-04-07,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Salem Black,Female,3,30.5,,Needs Checkup,Vaccinated,Dindigul,8600,2024-03-20,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Local,Male,2,65.6,,Good,Not Vaccinated,Salem,8600,2025-07-23,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Boer,Female,2,53.5,,Needs Checkup,Partially Vaccinated,Thanjavur,13900,2022-10-26,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Salem Black,Female,6,49.6,,Needs Checkup,Not Vaccinated,Tiruppur,9300,2025-02-14,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Tellicherry,Female,8,61.0,,Needs Checkup,Not Vaccinated,Namakkal,14200,2026-08-15,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Kodi Adu,Female,5,35.9,,Fair,Partially Vaccinated,Thanjavur,8200,2026-11-13,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Tellicherry,Female,1,47.1,,Fair,Vaccinated,Tiruppur,10200,2024-10-23,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Tellicherry,Female,1,48.6,,Good,Not Vaccinated,Thanjavur,11100,2023-12-16,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Kodi Adu,Male,8,66.5,,Good,Partially Vaccinated,Erode,16000,2026-06-16,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Local,Male,6,42.7,,Fair,Not Vaccinated,Tirunelveli,9900,2023-02-24,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Boer,Female,6,22.8,,Good,Vaccinated,Tirunelveli,12300,2026-09-20,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Tellicherry,Female,2,69.1,,Fair,Vaccinated,Madurai,12800,2023-05-02,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Salem Black,Male,5,60.3,,Good,Vaccinated,Salem,14800,2025-06-06,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Salem Black,Female,5,76.2,,Good,Partially Vaccinated,Dindigul,15300,2022-03-05,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Goat,Local,Female,5,20.5,,Needs Checkup,Partially Vaccinated,Thanjavur,9600,2023-09-13,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Kilakarsal,Male,4,34.9,,Fair,Not Vaccinated,Villupuram,10600,2022-04-21,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Madras Red,Female,3,55.6,,Good,Not Vaccinated,Salem,7400,2025-12-20,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Kilakarsal,Male,3,19.9,,Needs Checkup,Partially Vaccinated,Madurai,4100,2024-11-19,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Madras Red,Female,4,24.5,,Fair,Vaccinated,Thanjavur,5100,2024-10-24,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Local,Male,3,43.0,,Needs Checkup,Partially Vaccinated,Dindigul,12700,2025-08-03,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Local,Male,1,68.7,,Good,Vaccinated,Tiruppur,12100,2026-10-01,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Ramnad White,Male,5,20.3,,Needs Checkup,Not Vaccinated,Salem,6400,2026-07-21,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Kilakarsal,Male,1,44.8,,Fair,Not Vaccinated,Namakkal,6700,2025-12-16,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Ramnad White,Female,6,71.9,,Fair,Vaccinated,Tirunelveli,11700,2025-09-27,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Mecheri,Male,6,67.6,,Good,Vaccinated,Dindigul,14700,2025-11-15,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Mecheri,Male,2,33.2,,Fair,Not Vaccinated,Salem,8300,2026-04-23,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Madras Red,Male,3,49.4,,Good,Vaccinated,Tirunelveli,18400,2025-02-21,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Madras Red,Male,4,71.2,,Fair,Partially Vaccinated,Madurai,16400,2026-03-13,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Madras Red,Female,5,47.0,,Fair,Partially Vaccinated,Salem,10200,2024-01-10,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Ramnad White,Female,7,51.5,,Fair,Not Vaccinated,Dindigul,10300,2026-07-15,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Ramnad White,Male,7,28.8,,Good,Partially Vaccinated,Thanjavur,6000,2025-07-22,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Madras Red,Male,4,73.0,,Good,Partially Vaccinated,Salem,11300,2022-12-05,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Sheep,Kilakarsal,Female,7,55.3,,Fair,Partially Vaccinated,Salem,10700,2022-06-28,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Horse,Local,Female,14,583.9,,Needs Checkup,Vaccinated,Dindigul,80100,2024-04-24,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Horse,Marwari,Male,15,592.4,,Good,Not Vaccinated,Erode,88400,2024-01-10,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Horse,Kathiawari,Male,13,400.7,,Needs Checkup,Not Vaccinated,Thanjavur,128900,2022-10-28,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Horse,Kathiawari,Female,9,424.2,,Good,Partially Vaccinated,Villupuram,151500,2022-08-10,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Horse,Local,Male,7,275.9,,Needs Checkup,Partially Vaccinated,Tiruppur,129300,2024-04-13,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Horse,Kathiawari,Male,5,333.0,,Needs Checkup,Partially Vaccinated,Villupuram,165700,2025-05-01,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Horse,Local,Male,3,568.7,,Good,Not Vaccinated,Dindigul,165500,2023-10-09,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Horse,Local,Male,6,469.9,,Fair,Vaccinated,Coimbatore,153500,2022-05-11,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Horse,Local,Male,15,311.5,,Needs Checkup,Not Vaccinated,Salem,160500,2024-08-26,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Horse,Kathiawari,Female,12,531.5,,Good,Vaccinated,Dindigul,207300,2025-09-12,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Pig,Large White Yorkshire,Female,4,22.2,,Fair,Partially Vaccinated,Tirunelveli,15800,2026-07-27,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Pig,Duroc,Female,1,128.0,,Needs Checkup,Not Vaccinated,Dindigul,13300,2022-11-27,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Pig,Local,Female,3,123.9,,Good,Vaccinated,Erode,17000,2022-04-18,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Pig,Landrace,Male,4,92.6,,Needs Checkup,Not Vaccinated,Tirunelveli,18000,2022-08-20,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Pig,Local,Female,3,25.2,,Fair,Partially Vaccinated,Tiruppur,21300,2022-11-12,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Pig,Duroc,Female,1,83.7,,Fair,Vaccinated,Thanjavur,19800,2026-01-02,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Pig,Duroc,Female,2,178.2,,Good,Not Vaccinated,Villupuram,15600,2023-06-25,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Pig,Landrace,Female,5,20.5,,Needs Checkup,Partially Vaccinated,Salem,13900,2022-03-01,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Pig,Duroc,Female,2,114.2,,Fair,Vaccinated,Coimbatore,12200,2022-12-03,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Pig,Local,Female,4,144.5,,Fair,Not Vaccinated,Tirunelveli,14400,2026-05-15,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Hen/Chicken,Country Chicken,Male,0,5.5,,Needs Checkup,Vaccinated,Namakkal,1100,2022-02-11,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Hen/Chicken,Aseel,Male,0,1.4,,Fair,Not Vaccinated,Villupuram,800,2026-07-04,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Hen/Chicken,Country Chicken,Male,4,4.2,,Fair,Vaccinated,Thanjavur,1000,2025-07-24,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Hen/Chicken,Country Chicken,Male,2,2.8,,Good,Not Vaccinated,Madurai,1300,2022-02-14,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Hen/Chicken,Country Chicken,Female,2,4.6,,Needs Checkup,Not Vaccinated,Tirunelveli,900,2025-06-28,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Hen/Chicken,Kadaknath,Male,0,5.4,,Fair,Vaccinated,Villupuram,1100,2025-04-28,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Hen/Chicken,Country Chicken,Female,2,4.8,,Fair,Not Vaccinated,Tiruppur,600,2026-10-20,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Hen/Chicken,Country Chicken,Female,4,5.2,,Good,Partially Vaccinated,Madurai,1300,2024-06-01,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Hen/Chicken,Aseel,Female,1,3.5,,Good,Not Vaccinated,Namakkal,1000,2026-04-13,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Hen/Chicken,Kadaknath,Male,3,2.4,,Needs Checkup,Partially Vaccinated,Tiruppur,1100,2022-01-05,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Duck,Indian Runner,Male,4,1.0,,Fair,Not Vaccinated,Erode,600,2025-05-07,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Duck,Local,Male,0,2.1,,Needs Checkup,Not Vaccinated,Erode,700,2024-01-08,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Duck,Khaki Campbell,Male,4,1.0,,Good,Vaccinated,Thanjavur,900,2022-01-16,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Duck,Local,Female,3,1.5,,Needs Checkup,Not Vaccinated,Namakkal,900,2022-07-28,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Duck,Local,Female,0,2.4,,Fair,Not Vaccinated,Dindigul,600,2025-05-04,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Duck,Khaki Campbell,Male,0,4.4,,Needs Checkup,Partially Vaccinated,Salem,500,2023-07-19,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Duck,Khaki Campbell,Male,4,1.1,,Good,Partially Vaccinated,Madurai,800,2022-09-17,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Duck,Indian Runner,Female,2,2.1,,Good,Vaccinated,Salem,500,2023-11-03,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Duck,Indian Runner,Male,3,2.5,,Needs Checkup,Not Vaccinated,Villupuram,800,2024-11-11,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION
+Duck,Indian Runner,Male,3,1.1,,Fair,Not Vaccinated,Dindigul,300,2024-08-15,SYNTHETIC_SAMPLE_NOT_REAL_TRANSACTION

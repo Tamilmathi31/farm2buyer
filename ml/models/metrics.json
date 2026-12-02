@@ -1,0 +1,25 @@
+{
+  "model": "Random Forest Regressor",
+  "version": "RF-v1.0",
+  "n_estimators": 200,
+  "dataset_size": 122,
+  "train_size": 97,
+  "test_size": 25,
+  "mae": 7852.35,
+  "rmse": 13090.09,
+  "r2_score": 0.909,
+  "data_source_label": "SAMPLE/REFERENCE HISTORICAL DATA",
+  "numerical_features": [
+    "age",
+    "weight",
+    "milkYield"
+  ],
+  "categorical_features": [
+    "animalType",
+    "breed",
+    "gender",
+    "healthStatus",
+    "vaccinationStatus",
+    "district"
+  ]
+}
